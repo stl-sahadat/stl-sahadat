@@ -21,11 +21,20 @@
 
   <!-- Connect With Me (Direct Clickable Brand Badges) -->
   <p>
+    <a href="https://sahadathossain.pages.dev/" target="_blank">
+      <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=cloudflare&logoColor=00F0FF" alt="Main Portfolio" />
+    </a>
+    <a href="https://stl-sahadat.github.io/my-portfolio/" target="_blank">
+      <img src="https://img.shields.io/badge/3D_Portfolio-dc2626?style=for-the-badge&logo=threedotjs&logoColor=white" alt="3D Portfolio" />
+    </a>
     <a href="https://linkedin.com/in/mdsahadatconnact" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="https://youtube.com/@SahadatAutomation" target="_blank">
       <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+    </a>
+    <a href="https://x.com/stl_sahadat" target="_blank">
+      <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X Twitter" />
     </a>
     <a href="https://mail.google.com/mail/?view=cm&fs=1&to=stdrsahadat@gmail.com" target="_blank">
       <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
@@ -44,7 +53,10 @@
 
 ### Executive Profile & Overview
 
-Experienced **AI Agent Engineer** and **Solutions Architect** dedicated to designing and deploying production-grade **Autonomous AI Agents**, **Multi-Agent Orchestration Frameworks**, and **Scalable Full-Stack Cloud Platforms**. Passionate about transforming complex cognitive workflows into highly automated, reliable, and intelligent digital systems.
+Experienced **AI Agent Engineer** and **Solutions Architect** (**stlsahadat** / **Md Sahadat Hossain**) dedicated to designing and deploying production-grade **Autonomous AI Agents**, **Multi-Agent Orchestration Frameworks**, and **Scalable Full-Stack Cloud Platforms**. Passionate about transforming complex cognitive workflows into highly automated, reliable, and intelligent digital systems.
+
+- **Main Portfolio:** [https://sahadathossain.pages.dev/](https://sahadathossain.pages.dev/)
+- **3D Interactive Showcase:** [https://stl-sahadat.github.io/my-portfolio/](https://stl-sahadat.github.io/my-portfolio/)
 
 - **AI & Agentic Systems:** Developing goal-driven autonomous agents, multi-agent collaboration pipelines, and automated reasoning loops.
 - **Prompt Engineering & LLM Architecture:** Advanced Chain-of-Thought (CoT), few-shot prompting, function calling, tool use, and context optimization.
